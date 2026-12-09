@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alejandro Quiles | Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #e2e8f0;
+            line-height: 1.7;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 20px 8%;
+            background: #111827;
+            border-bottom: 1px solid #263449;
+        }
+
+        nav h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: #e2e8f0;
+            text-decoration: none;
+            margin: 8px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        header {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #0f172a, #172554);
+        }
+
+        header h1 {
+            font-size: clamp(36px, 7vw, 60px);
+            color: white;
+        }
+
+        header h3 {
+            color: #38bdf8;
+            font-size: 22px;
+            margin: 12px 0;
+        }
+
+        header p {
+            max-width: 650px;
+            margin: 20px auto;
+            color: #cbd5e1;
+        }
+
+        .button {
+            display: inline-block;
+            background: #38bdf8;
+            color: #0f172a;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 8px;
+        }
+
+        .button:hover {
+            background: #7dd3fc;
+        }
+
+        section {
+            max-width: 1100px;
+            margin: auto;
+            padding: 60px 25px;
+        }
+
+        section h2 {
+            font-size: 30px;
+            color: #38bdf8;
+            margin-bottom: 25px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: #111827;
+            border: 1px solid #263449;
+            border-radius: 12px;
+            padding: 25px;
+        }
+
+        .card h3 {
+            color: white;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            margin-bottom: 15px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #1e3a5f;
+            color: #7dd3fc;
+            padding: 5px 12px;
+            border-radius: 6px;
+            margin: 4px;
+            font-size: 13px;
+        }
+
+        footer {
+            text-align: center;
+            background: #111827;
+            padding: 25px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h2>AQ.</h2>
+        <div>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#resume">Resume</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header>
+        <p>WELCOME TO MY PORTFOLIO</p>
+        <h1>Alejandro Quiles</h1>
+        <h3>Cybersecurity & Software Development</h3>
+        <p>
+            Cybersecurity student at Oklahoma Wesleyan University
+            passionate about technology, programming, security,
+            and solving real-world problems.
+        </p>
+        <a class="button" href="#projects">View My Projects</a>
+        <a class="button" href="https://github.com/alejandro21-24">
+            GitHub Profile
+        </a>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a cybersecurity student at Oklahoma Wesleyan
+            University with an interest in software development,
+            application security, and technology. I enjoy learning
+            new programming languages, solving technical problems,
+            and building applications that improve my skills.
+            My goal is to continue developing my technical knowledge
+            and pursue a career in the technology industry.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Programming</h3>
+                <span class="tag">Python</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">SQL</span>
+            </div>
+
+            <div class="card">
+                <h3>Software Development</h3>
+                <span class="tag">Node.js</span>
+                <span class="tag">Express</span>
+                <span class="tag">React</span>
+                <span class="tag">REST APIs</span>
+                <span class="tag">SQLite</span>
+            </div>
+
+            <div class="card">
+                <h3>Tools & Security</h3>
+                <span class="tag">Git</span>
+                <span class="tag">GitHub</span>
+                <span class="tag">Docker</span>
+                <span class="tag">Linux</span>
+                <span class="tag">JWT</span>
+                <span class="tag">Cybersecurity</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Featured Projects</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>Organization Depth</h3>
+                <p>
+                    Developed a Python algorithm to calculate the
+                    maximum depth of an organizational hierarchy
+                    using recursion and Depth-First Search.
+                    Presented the solution in a simulated technical
+                    interview, demonstrating algorithm analysis
+                    and technical communication skills.
+                </p>
+                <span class="tag">Python</span>
+                <span class="tag">Recursion</span>
+                <span class="tag">DFS</span>
+                <span class="tag">Data Structures</span>
+            </div>
+
+            <div class="card">
+                <h3>Student Task Manager</h3>
+                <p>
+                    Developed a full-stack application designed
+                    to help students organize academic tasks
+                    and manage assignments.
+                </p>
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">Docker</span>
+            </div>
+
+            <div class="card">
+                <h3>Authorized Project Management API</h3>
+                <p>
+                    Implemented authentication and role-based
+                    authorization to control access to projects
+                    and tasks based on user permissions.
+                </p>
+                <span class="tag">Express</span>
+                <span class="tag">JWT</span>
+                <span class="tag">RBAC</span>
+                <span class="tag">Security</span>
+            </div>
+
+            <div class="card">
+                <h3>University Course Catalog</h3>
+                <p>
+                    Developed a REST API for managing university
+                    courses using database operations and
+                    CRUD functionality.
+                </p>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Express</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">REST API</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="resume">
+        <h2>Resume</h2>
+        <p>
+            My resume highlights my education, technical skills,
+            academic projects, and professional development.
+        </p>
+        <p>Updated resume coming soon.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>
+            I am interested in opportunities in cybersecurity,
+            software development, and technology.
+        </p>
+        <a class="button" href="https://github.com/alejandro21-24">
+            Connect on GitHub
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 Alejandro Quiles | Professional Portfolio</p>
+    </footer>
+
+</body>
+</html>
