@@ -4,7 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alejandro Quiles | Portfolio</title>
+    <meta name="description" content="Alejandro Quiles - Cybersecurity and Software Development Portfolio">
+    <title>Alejandro Quiles | Professional Portfolio</title>
+
     <style>
         * {
             margin: 0;
@@ -28,6 +30,7 @@
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
+            gap: 15px;
             padding: 20px 8%;
             background: #111827;
             border-bottom: 1px solid #263449;
@@ -35,11 +38,13 @@
 
         nav h2 {
             color: #38bdf8;
+            font-size: 28px;
         }
 
         nav a {
             color: #e2e8f0;
             text-decoration: none;
+            display: inline-block;
             margin: 8px;
         }
 
@@ -54,20 +59,26 @@
         }
 
         header h1 {
-            font-size: clamp(36px, 7vw, 60px);
+            font-size: clamp(36px, 7vw, 65px);
             color: white;
         }
 
         header h3 {
             color: #38bdf8;
-            font-size: 22px;
+            font-size: 24px;
             margin: 12px 0;
         }
 
         header p {
-            max-width: 650px;
+            max-width: 700px;
             margin: 20px auto;
             color: #cbd5e1;
+        }
+
+        .eyebrow {
+            letter-spacing: 3px;
+            font-size: 13px;
+            font-weight: bold;
         }
 
         .button {
@@ -78,28 +89,46 @@
             border-radius: 8px;
             text-decoration: none;
             font-weight: bold;
-            margin: 8px;
+            margin: 8px 8px 8px 0;
+            transition: 0.2s;
         }
 
         .button:hover {
             background: #7dd3fc;
+            transform: translateY(-2px);
+        }
+
+        .secondary {
+            background: transparent;
+            color: #38bdf8;
+            border: 1px solid #38bdf8;
+        }
+
+        .secondary:hover {
+            background: #1e293b;
         }
 
         section {
-            max-width: 1100px;
+            max-width: 1150px;
             margin: auto;
             padding: 60px 25px;
         }
 
         section h2 {
-            font-size: 30px;
+            font-size: 32px;
             color: #38bdf8;
             margin-bottom: 25px;
         }
 
+        .category {
+            color: #e2e8f0;
+            font-size: 23px;
+            margin: 35px 0 20px;
+        }
+
         .grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
             gap: 22px;
         }
 
@@ -108,6 +137,12 @@
             border: 1px solid #263449;
             border-radius: 12px;
             padding: 25px;
+            transition: 0.2s;
+        }
+
+        .card:hover {
+            border-color: #38bdf8;
+            transform: translateY(-3px);
         }
 
         .card h3 {
@@ -126,24 +161,95 @@
             color: #7dd3fc;
             padding: 5px 12px;
             border-radius: 6px;
-            margin: 4px;
+            margin: 4px 2px;
             font-size: 13px;
+        }
+
+        .featured {
+            border: 1px solid #38bdf8;
+            background: linear-gradient(135deg, #111827, #172554);
+            padding: 30px;
+            margin-bottom: 25px;
+        }
+
+        .featured-label {
+            color: #38bdf8;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .stat {
+            text-align: center;
+            padding: 20px;
+            background: #111827;
+            border: 1px solid #263449;
+            border-radius: 10px;
+        }
+
+        .stat strong {
+            display: block;
+            font-size: 27px;
+            color: #38bdf8;
+        }
+
+        .education {
+            border-left: 3px solid #38bdf8;
+            padding-left: 20px;
+            margin-bottom: 25px;
+        }
+
+        .education h3 {
+            color: white;
+        }
+
+        .contact {
+            text-align: center;
         }
 
         footer {
             text-align: center;
             background: #111827;
+            border-top: 1px solid #263449;
             padding: 25px;
             color: #94a3b8;
         }
+
+        @media (max-width: 600px) {
+            nav {
+                justify-content: center;
+                text-align: center;
+            }
+
+            header {
+                padding: 65px 20px;
+            }
+
+            section {
+                padding: 40px 20px;
+            }
+        }
     </style>
 </head>
+
 <body>
+
+    <!-- NAVIGATION -->
 
     <nav>
         <h2>AQ.</h2>
+
         <div>
             <a href="#about">About</a>
+            <a href="#education">Education</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
             <a href="#resume">Resume</a>
@@ -151,152 +257,587 @@
         </div>
     </nav>
 
+    <!-- HOME -->
+
     <header>
-        <p>WELCOME TO MY PORTFOLIO</p>
+        <p class="eyebrow">WELCOME TO MY PROFESSIONAL PORTFOLIO</p>
+
         <h1>Alejandro Quiles</h1>
+
         <h3>Cybersecurity & Software Development</h3>
+
         <p>
             Cybersecurity student at Oklahoma Wesleyan University
-            passionate about technology, programming, security,
-            and solving real-world problems.
+            with hands-on experience in application security,
+            software development, incident analysis, and
+            technical problem-solving.
         </p>
-        <a class="button" href="#projects">View My Projects</a>
-        <a class="button" href="https://github.com/alejandro21-24">
-            GitHub Profile
+
+        <a class="button" href="#projects">
+            Explore My Projects
+        </a>
+
+        <a class="button secondary" href="resume.pdf"
+           target="_blank" rel="noopener noreferrer">
+            View Resume
         </a>
     </header>
 
+    <!-- ABOUT ME -->
+
     <section id="about">
         <h2>About Me</h2>
+
         <p>
             I am a cybersecurity student at Oklahoma Wesleyan
-            University with an interest in software development,
-            application security, and technology. I enjoy learning
-            new programming languages, solving technical problems,
-            and building applications that improve my skills.
-            My goal is to continue developing my technical knowledge
-            and pursue a career in the technology industry.
+            University with a strong interest in application
+            security, software engineering, and technology.
+            My academic experience includes penetration testing
+            labs, incident analysis, vulnerability assessment,
+            backend development, and data structures.
         </p>
+
+        <br>
+
+        <p>
+            As a collegiate baseball player and founder of
+            Quiles Baseball Development, I have developed
+            leadership, discipline, teamwork, communication,
+            and time management skills. I bring these same
+            qualities to my technical projects and professional
+            development.
+        </p>
+
+        <br>
+
+        <p>
+            My goal is to pursue opportunities in cybersecurity,
+            information technology, and software development
+            while continuing to build secure, reliable, and
+            efficient solutions.
+        </p>
+
+        <div class="stats">
+
+            <div class="stat">
+                <strong>4.0</strong>
+                GPA in Degree Classes
+            </div>
+
+            <div class="stat">
+                <strong>9</strong>
+                Academic Projects
+            </div>
+
+            <div class="stat">
+                <strong>2027</strong>
+                Expected Graduation
+            </div>
+
+        </div>
     </section>
 
+    <!-- EDUCATION -->
+
+    <section id="education">
+
+        <h2>Education</h2>
+
+        <div class="education">
+            <h3>Oklahoma Wesleyan University</h3>
+
+            <p>Bachelor's Degree in Cybersecurity</p>
+
+            <p>Bartlesville, Oklahoma</p>
+
+            <p>Expected Graduation: May 2027</p>
+
+            <p>Overall GPA: 3.4 / 4.0</p>
+        </div>
+
+        <div class="education">
+            <h3>Vernon College</h3>
+            <p>Associate Degree in Science</p>
+        </div>
+
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+
     <section id="skills">
+
         <h2>Technical Skills</h2>
+
         <div class="grid">
+
             <div class="card">
-                <h3>Programming</h3>
+                <h3>Cybersecurity & Networking</h3>
+
+                <span class="tag">Kali Linux</span>
+                <span class="tag">Nmap</span>
+                <span class="tag">Wireshark</span>
+                <span class="tag">Metasploit</span>
+                <span class="tag">MITRE ATT&CK</span>
+                <span class="tag">Penetration Testing Labs</span>
+                <span class="tag">Vulnerability Assessment</span>
+                <span class="tag">Incident Analysis</span>
+                <span class="tag">Application Security</span>
+                <span class="tag">Log Analysis</span>
+            </div>
+
+            <div class="card">
+                <h3>Programming & Development</h3>
+
                 <span class="tag">Python</span>
                 <span class="tag">JavaScript</span>
                 <span class="tag">HTML</span>
                 <span class="tag">CSS</span>
                 <span class="tag">SQL</span>
-            </div>
-
-            <div class="card">
-                <h3>Software Development</h3>
+                <span class="tag">Flask</span>
                 <span class="tag">Node.js</span>
                 <span class="tag">Express</span>
                 <span class="tag">React</span>
-                <span class="tag">REST APIs</span>
                 <span class="tag">SQLite</span>
+                <span class="tag">REST APIs</span>
+                <span class="tag">JSON/XML</span>
             </div>
 
             <div class="card">
-                <h3>Tools & Security</h3>
+                <h3>DevOps & Systems</h3>
+
                 <span class="tag">Git</span>
                 <span class="tag">GitHub</span>
                 <span class="tag">Docker</span>
+                <span class="tag">Docker Compose</span>
                 <span class="tag">Linux</span>
-                <span class="tag">JWT</span>
-                <span class="tag">Cybersecurity</span>
+                <span class="tag">VS Code</span>
+                <span class="tag">GitHub Actions</span>
+                <span class="tag">CI/CD</span>
+                <span class="tag">Cloud Run</span>
             </div>
+
+            <div class="card">
+                <h3>Security Concepts</h3>
+
+                <span class="tag">JWT Authentication</span>
+                <span class="tag">RBAC</span>
+                <span class="tag">MFA</span>
+                <span class="tag">Least Privilege</span>
+                <span class="tag">Risk Analysis</span>
+                <span class="tag">Security Controls</span>
+                <span class="tag">SQL Injection Labs</span>
+                <span class="tag">XSS Labs</span>
+            </div>
+
+            <div class="card">
+                <h3>Data Structures & Algorithms</h3>
+
+                <span class="tag">Lists</span>
+                <span class="tag">Trees</span>
+                <span class="tag">Recursion</span>
+                <span class="tag">Stacks</span>
+                <span class="tag">Queues</span>
+                <span class="tag">DFS</span>
+                <span class="tag">Algorithm Analysis</span>
+                <span class="tag">Time Complexity</span>
+            </div>
+
+            <div class="card">
+                <h3>Professional Skills</h3>
+
+                <span class="tag">Leadership</span>
+                <span class="tag">Teamwork</span>
+                <span class="tag">Communication</span>
+                <span class="tag">Problem-Solving</span>
+                <span class="tag">Time Management</span>
+                <span class="tag">Technical Documentation</span>
+            </div>
+
         </div>
     </section>
 
+    <!-- PROJECTS -->
+
     <section id="projects">
-        <h2>Featured Projects</h2>
+
+        <h2>My Projects</h2>
+
+        <!-- FINAL PROJECT -->
+
+        <div class="card featured">
+
+            <div class="featured-label">
+                FEATURED FINAL PROJECT | 2026
+            </div>
+
+            <h3>Organization Depth</h3>
+
+            <p>
+                Developed a Python solution that calculates
+                the maximum depth of an organizational hierarchy
+                using nested lists, recursion, and Depth-First
+                Search (DFS).
+            </p>
+
+            <p>
+                The algorithm achieves O(n) time complexity by
+                visiting each employee once. This project
+                demonstrates my ability to select appropriate
+                data structures, analyze algorithm efficiency,
+                and solve hierarchical problems.
+            </p>
+
+            <p>
+                One of the main challenges was understanding
+                how recursive functions return values from
+                different levels of a tree. Testing different
+                organizational structures helped strengthen
+                my understanding of recursive problem-solving.
+            </p>
+
+            <p>
+                I also completed a simulated technical interview
+                where I explained my code, problem-solving
+                approach, and algorithm complexity.
+                This project connects my programming,
+                analytical thinking, and technical communication
+                skills with my interest in software development.
+            </p>
+
+            <span class="tag">Python</span>
+            <span class="tag">Recursion</span>
+            <span class="tag">DFS</span>
+            <span class="tag">Data Structures</span>
+            <span class="tag">O(n) Complexity</span>
+
+            <br>
+
+            <a class="button"
+               href="https://leetcode.com/playground/m33ZjFyw/"
+               target="_blank" rel="noopener noreferrer">
+                View LeetCode Solution
+            </a>
+
+        </div>
+
+        <!-- CYBERSECURITY PROJECTS -->
+
+        <h3 class="category">Cybersecurity Projects</h3>
 
         <div class="grid">
 
             <div class="card">
-                <h3>Organization Depth</h3>
+
+                <h3>Web Application Security Labs</h3>
+
                 <p>
-                    Developed a Python algorithm to calculate the
-                    maximum depth of an organizational hierarchy
-                    using recursion and Depth-First Search.
-                    Presented the solution in a simulated technical
-                    interview, demonstrating algorithm analysis
-                    and technical communication skills.
+                    Practiced SQL injection and cross-site
+                    scripting concepts in intentionally
+                    vulnerable applications, including DVWA
+                    and OWASP Juice Shop. Studied common
+                    vulnerabilities and defensive security
+                    concepts in controlled lab environments.
                 </p>
-                <span class="tag">Python</span>
-                <span class="tag">Recursion</span>
-                <span class="tag">DFS</span>
-                <span class="tag">Data Structures</span>
+
+                <span class="tag">DVWA</span>
+                <span class="tag">OWASP Juice Shop</span>
+                <span class="tag">SQL Injection</span>
+                <span class="tag">XSS</span>
+
             </div>
 
             <div class="card">
-                <h3>Student Task Manager</h3>
+
+                <h3>Cybersecurity Incident Analysis</h3>
+
                 <p>
-                    Developed a full-stack application designed
-                    to help students organize academic tasks
-                    and manage assignments.
+                    Analyzed authentication, audit, and alert
+                    logs to identify suspicious activity and
+                    potential indicators of compromise.
+                    Developed an incident timeline, mapped
+                    behaviors to MITRE ATT&CK, and recommended
+                    defensive security controls.
                 </p>
+
+                <span class="tag">Log Analysis</span>
+                <span class="tag">MITRE ATT&CK</span>
+                <span class="tag">Incident Analysis</span>
+                <span class="tag">Risk Management</span>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Authorized Project Management API</h3>
+
+                <p>
+                    Implemented JWT authentication and
+                    role-based authorization for a project
+                    management REST API. Designed access
+                    controls for employees, managers, and
+                    administrators based on their permissions.
+                </p>
+
+                <span class="tag">Node.js</span>
+                <span class="tag">Express</span>
+                <span class="tag">JWT</span>
+                <span class="tag">RBAC</span>
+
+            </div>
+
+        </div>
+
+        <!-- SOFTWARE DEVELOPMENT -->
+
+        <h3 class="category">Software Development Projects</h3>
+
+        <div class="grid">
+
+            <div class="card">
+
+                <h3>Campus Connect Application</h3>
+
+                <p>
+                    Developed application endpoints for
+                    internal and external campus events.
+                    Created a relational database schema
+                    and implemented CRUD operations through
+                    APIs. Troubleshot database and
+                    route-rendering issues.
+                </p>
+
+                <span class="tag">Python</span>
+                <span class="tag">Flask</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">REST API</span>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Student Task Manager</h3>
+
+                <p>
+                    Developed a full-stack application
+                    that helps students organize assignments
+                    and academic tasks. Used containerization
+                    and automated deployment workflows to
+                    support application delivery.
+                </p>
+
                 <span class="tag">React</span>
                 <span class="tag">Node.js</span>
                 <span class="tag">SQLite</span>
                 <span class="tag">Docker</span>
+                <span class="tag">Cloud Run</span>
+                <span class="tag">CI/CD</span>
+
             </div>
 
             <div class="card">
-                <h3>Authorized Project Management API</h3>
-                <p>
-                    Implemented authentication and role-based
-                    authorization to control access to projects
-                    and tasks based on user permissions.
-                </p>
-                <span class="tag">Express</span>
-                <span class="tag">JWT</span>
-                <span class="tag">RBAC</span>
-                <span class="tag">Security</span>
-            </div>
 
-            <div class="card">
                 <h3>University Course Catalog</h3>
+
                 <p>
-                    Developed a REST API for managing university
-                    courses using database operations and
-                    CRUD functionality.
+                    Developed a database-driven REST API
+                    for managing university courses,
+                    including course codes, instructors,
+                    schedules, credits, and capacity.
+                    Implemented CRUD functionality.
                 </p>
+
                 <span class="tag">JavaScript</span>
                 <span class="tag">Express</span>
                 <span class="tag">SQLite</span>
-                <span class="tag">REST API</span>
+                <span class="tag">CRUD</span>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Docker Compose Application Lab</h3>
+
+                <p>
+                    Used Docker Compose to launch and manage
+                    a multi-container WordPress and MySQL
+                    application stack. Gained practical
+                    experience with containerization and
+                    multi-service application environments.
+                </p>
+
+                <span class="tag">Docker</span>
+                <span class="tag">Docker Compose</span>
+                <span class="tag">WordPress</span>
+                <span class="tag">MySQL</span>
+
             </div>
 
         </div>
+
+        <!-- DATA STRUCTURES -->
+
+        <h3 class="category">Data Structures & Algorithms</h3>
+
+        <div class="grid">
+
+            <div class="card">
+
+                <h3>Company Directory Binary Tree</h3>
+
+                <p>
+                    Implemented a binary-tree-based employee
+                    directory using Python. Used recursive
+                    insertion and traversal to organize
+                    employees within a hierarchical structure
+                    supporting two direct reports.
+                </p>
+
+                <span class="tag">Python</span>
+                <span class="tag">Binary Trees</span>
+                <span class="tag">Recursion</span>
+                <span class="tag">Tree Traversal</span>
+
+            </div>
+
+        </div>
+
+        <br>
+
+        <a class="button secondary"
+           href="https://github.com/alejandro21-24?tab=repositories"
+           target="_blank" rel="noopener noreferrer">
+            Explore My GitHub Repositories
+        </a>
+
     </section>
+
+    <!-- LEADERSHIP -->
+
+    <section id="leadership">
+
+        <h2>Leadership & Experience</h2>
+
+        <div class="grid">
+
+            <div class="card">
+
+                <h3>Quiles Baseball Development</h3>
+
+                <p>
+                    Founder and Baseball Clinic Instructor.
+                    Lead youth development activities,
+                    organize training routines, teach
+                    fundamental baseball skills, and
+                    coordinate scheduling and administrative
+                    responsibilities.
+                </p>
+
+                <span class="tag">Leadership</span>
+                <span class="tag">Entrepreneurship</span>
+                <span class="tag">Coaching</span>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Collegiate Baseball</h3>
+
+                <p>
+                    Collegiate baseball experience at four
+                    colleges, developing discipline,
+                    adaptability, teamwork, and the ability
+                    to perform under pressure.
+                </p>
+
+                <span class="tag">Teamwork</span>
+                <span class="tag">Discipline</span>
+                <span class="tag">Adaptability</span>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Honors & Achievements</h3>
+
+                <p>Valedictorian — ProBaseball Academy</p>
+
+                <p>Best Infielder Award</p>
+
+                <p>4.0 GPA in Cybersecurity Degree Classes</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- RESUME -->
 
     <section id="resume">
+
         <h2>Resume</h2>
-        <p>
-            My resume highlights my education, technical skills,
-            academic projects, and professional development.
-        </p>
-        <p>Updated resume coming soon.</p>
+
+        <div class="card">
+
+            <p>
+                My resume highlights my education,
+                cybersecurity experience, technical skills,
+                software development projects, leadership,
+                and professional achievements.
+            </p>
+
+            <a class="button" href="resume.pdf"
+               target="_blank" rel="noopener noreferrer">
+                View My Resume
+            </a>
+
+            <a class="button secondary"
+               href="resume.pdf" download>
+                Download Resume
+            </a>
+
+        </div>
+
     </section>
 
-    <section id="contact">
-        <h2>Contact</h2>
+    <!-- CONTACT -->
+
+    <section id="contact" class="contact">
+
+        <h2>Let's Connect</h2>
+
         <p>
-            I am interested in opportunities in cybersecurity,
-            software development, and technology.
+            I am interested in cybersecurity internships,
+            IT opportunities, software development roles,
+            and professional networking.
         </p>
-        <a class="button" href="https://github.com/alejandro21-24">
-            Connect on GitHub
+
+        <br>
+
+        <a class="button"
+           href="https://www.linkedin.com/in/alejandroquiless"
+           target="_blank" rel="noopener noreferrer">
+            LinkedIn
         </a>
+
+        <a class="button secondary"
+           href="https://github.com/alejandro21-24"
+           target="_blank" rel="noopener noreferrer">
+            GitHub
+        </a>
+
+        <a class="button secondary"
+           href="mailto:Alejandroquiles42@gmail.com">
+            Email Me
+        </a>
+
     </section>
+
+    <!-- FOOTER -->
 
     <footer>
-        <p>© 2026 Alejandro Quiles | Professional Portfolio</p>
+        <p>© 2026 Alejandro Quiles. All Rights Reserved.</p>
+        <p>Cybersecurity | Software Development | Technology</p>
     </footer>
 
 </body>
